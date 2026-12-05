@@ -721,6 +721,54 @@ button { font: inherit; background: none; border: none; cursor: pointer; color: 
   color: var(--muted); font-size: .92rem; line-height: 1.7;
 }
 
+/* Calculateur de devis express */
+.quote-calc {
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+  border: 1px solid var(--line); border-radius: var(--card-radius);
+  background: var(--bg); overflow: hidden;
+}
+.quote-calc__head {
+  padding: 1.75rem 1.75rem 0;
+}
+.quote-calc__title {
+  font-family: var(--font-display); font-weight: 500;
+  font-size: clamp(1.15rem, 2.4vw, 1.45rem); letter-spacing: -.01em;
+  margin-top: .35rem;
+}
+.quote-calc__body { padding: 1.5rem 1.75rem 1.75rem; display: flex; flex-direction: column; gap: 1.5rem; }
+.quote-calc__group { display: flex; flex-direction: column; gap: .75rem; }
+.quote-calc__summary {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 1.5rem; flex-wrap: wrap;
+  padding-top: 1.5rem; border-top: 1px solid var(--line);
+}
+.quote-calc__amount { margin-top: .4rem; font-family: var(--font-display); font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 700; letter-spacing: -.02em; }
+.quote-calc__amount strong { color: var(--accent); }
+.quote-calc__actions { display: flex; flex-direction: column; align-items: flex-end; gap: .6rem; }
+.quote-calc__note { color: var(--muted); font-size: .78rem; max-width: 32ch; text-align: right; }
+
+/* Barre d'actions fixe — mobile uniquement */
+.mobile-cta {
+  display: none;
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 140;
+  padding: .6rem max(1rem, env(safe-area-inset-left)) .6rem;
+  padding-bottom: max(.6rem, env(safe-area-inset-bottom));
+  gap: .6rem;
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-top: 1px solid var(--line);
+}
+.mobile-cta__btn {
+  flex: 1; display: flex; align-items: center; justify-content: center; gap: .5rem;
+  min-height: 48px; border-radius: 999px;
+  font-weight: 600; font-size: .95rem;
+}
+.mobile-cta__btn--wa { background: var(--ink); color: var(--bg); border: 1px solid var(--line); }
+.mobile-cta__btn--wa svg { color: var(--accent); }
+.mobile-cta__btn--book { background: var(--accent); color: #fff; }
+.mobile-cta__btn:active { transform: scale(.98); }
+
 /* WhatsApp flottant */
 .wa-float {
   position: fixed; right: clamp(1rem, 3vw, 1.75rem); bottom: clamp(1rem, 3vw, 1.75rem); z-index: 150;
@@ -748,7 +796,7 @@ button { font: inherit; background: none; border: none; cursor: pointer; color: 
 .wa-float:hover .wa-float__tip, .wa-float:focus-visible .wa-float__tip {
   opacity: 1; transform: translateY(-50%) translateX(0);
 }
-@media print { .wa-float { display: none; } }
+@media print { .wa-float, .mobile-cta { display: none !important; } }
 
 /* ============================================================
    CONTACT — texte + formulaire
@@ -1159,6 +1207,14 @@ html[lang="fr"] .lang-en { display: none !important; }
   .faq__item > p { padding: 0 1rem 1rem; }
 }
 @media (max-width: 720px) {
+  body { padding-bottom: 78px; }
+  .mobile-cta { display: flex; }
+  .wa-float { display: none; }
+  .quote-calc__summary { flex-direction: column; align-items: stretch; }
+  .quote-calc__actions { align-items: stretch; }
+  .quote-calc__actions .btn { width: 100%; }
+  .quote-calc__note { text-align: center; max-width: none; }
+  .quote-calc__head, .quote-calc__body { padding-left: 1.15rem; padding-right: 1.15rem; }
   .nav__links a.nav__book {
     margin: .9rem 0 1.1rem; padding: .85rem 1rem; text-align: center;
     display: flex; justify-content: center; border-top: 0;
