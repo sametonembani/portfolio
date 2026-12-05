@@ -1093,9 +1093,40 @@ html[lang="fr"] .lang-en { display: none !important; }
 .booking__summary .btn--ghost { width: 100%; }
 .booking__summary .form__status { margin-top: .25rem; }
 
+/* Avant-goût réalisations sur la page réservation */
+.booking__teaser {
+  margin: 0 auto 2.25rem; max-width: 72ch;
+  display: flex; align-items: center; gap: 1rem;
+  padding: .85rem 1.1rem;
+  border: 1px solid var(--line); border-radius: var(--radius);
+  background: var(--bg);
+  transition: border-color .25s, transform .25s, box-shadow .25s;
+}
+.booking__teaser:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+.booking__teaser-thumbs { display: flex; flex: none; }
+.booking__teaser-thumbs img {
+  width: 48px; height: 64px; object-fit: cover; object-position: top;
+  border-radius: 6px; border: 1px solid var(--line);
+  margin-left: -14px;
+  transition: transform .25s var(--ease);
+}
+.booking__teaser-thumbs img:first-child { margin-left: 0; }
+.booking__teaser:hover .booking__teaser-thumbs img { transform: translateY(-3px); }
+.booking__teaser-thumbs img:nth-child(2) { transition-delay: .05s; }
+.booking__teaser-thumbs img:nth-child(3) { transition-delay: .1s; }
+.booking__teaser-text { display: flex; flex-direction: column; gap: .15rem; min-width: 0; }
+.booking__teaser-text strong { font-size: .93rem; font-weight: 600; line-height: 1.35; }
+.booking__teaser-text span:not(.booking__teaser-text strong) { color: var(--muted); font-size: .8rem; line-height: 1.4; }
+.booking__teaser > svg { flex: none; margin-left: auto; color: var(--accent); }
+
 @media (max-width: 900px) {
   .booking__grid { grid-template-columns: 1fr; }
   .booking__summary { position: static; }
+  .booking__teaser { margin: 0 0 1.75rem; }
 }
 
 @media print {

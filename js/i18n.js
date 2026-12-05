@@ -205,6 +205,8 @@ const I18N = {
     "bk.ok": "C'est noté ! Votre demande de rendez-vous est envoyée. Je confirme sous 24 h.",
     "bk.fail": "Envoi impossible depuis cette page. Envoyez votre demande sur WhatsApp, elle est déjà pré-remplie.",
     "bk.hint": "Les créneaux sont en heure de Brazzaville (GMT+1).",
+    "bk.teaser": "Hésitez encore ? Jetez un œil à mes réalisations",
+    "bk.teaserSub": "10 affiches de campagne, événements et culture — cliquez pour voir la galerie",
   },
   en: {
     "meta.title": "Sametone MBANI — Graphic Designer",
@@ -405,6 +407,8 @@ const I18N = {
     "bk.ok": "Noted! Your booking request has been sent. I confirm within 24 h.",
     "bk.fail": "Could not send from this page. Send your request on WhatsApp — it is already pre-filled.",
     "bk.hint": "Times are in Brazzaville time (GMT+1).",
+    "bk.teaser": "Still deciding? Take a look at my work",
+    "bk.teaserSub": "10 posters for campaigns, events and culture — click to see the gallery",
   },
 };
 
