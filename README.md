@@ -167,7 +167,7 @@ et boutons masqués, affiches en 3 colonnes).
 Le site est hébergé sur **Vercel** et déployé automatiquement :
 
 - Dépôt GitHub : `github.com/sametonembani/portfolio`
-- Site : `https://portfolio-rust-mu.vercel.app`
+- Site : `https://portfolio-rust-mu-83j0wms5dk.vercel.app`
 - Chaque `git push` sur la branche `main` redéploie le site en ~20 secondes.
 
 ```powershell
@@ -181,7 +181,7 @@ Les fichiers `assets/posters/_original/` (30 Mo d'originaux) sont exclus par
 
 ⚠️ Le domaine du site apparaît dans `canonical`, les balises Open Graph, le
 JSON-LD, `sitemap.xml` et `robots.txt`. En cas de changement de domaine
-(ex. achat d'un `.com`), remplacez `portfolio-rust-mu.vercel.app` partout.
+(ex. achat d'un `.com`), remplacez `portfolio-rust-mu-83j0wms5dk.vercel.app` partout.
 
 ## Fonctionnalités
 
