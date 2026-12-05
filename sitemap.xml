@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://portfolio-rust-mu-83j0wms5dk.vercel.app/</loc><priority>1.0</priority></url>
+  <url><loc>https://portfolio-rust-mu-83j0wms5dk.vercel.app/reservation.html</loc><priority>0.9</priority></url>
   <url><loc>https://portfolio-rust-mu-83j0wms5dk.vercel.app/projet-arkeos-1.html</loc><priority>0.8</priority></url>
   <url><loc>https://portfolio-rust-mu-83j0wms5dk.vercel.app/projet-arkeos-2.html</loc><priority>0.8</priority></url>
   <url><loc>https://portfolio-rust-mu-83j0wms5dk.vercel.app/projet-azasa.html</loc><priority>0.8</priority></url>
@@ -11,4 +12,6 @@
   <url><loc>https://portfolio-rust-mu-83j0wms5dk.vercel.app/projet-praise-the-lord.html</loc><priority>0.8</priority></url>
   <url><loc>https://portfolio-rust-mu-83j0wms5dk.vercel.app/projet-sun.html</loc><priority>0.8</priority></url>
   <url><loc>https://portfolio-rust-mu-83j0wms5dk.vercel.app/projet-yomi.html</loc><priority>0.8</priority></url>
+  <url><loc>https://portfolio-rust-mu-83j0wms5dk.vercel.app/mentions-legales.html</loc><priority>0.3</priority></url>
+  <url><loc>https://portfolio-rust-mu-83j0wms5dk.vercel.app/confidentialite.html</loc><priority>0.3</priority></url>
 </urlset>

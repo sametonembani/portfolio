@@ -16,6 +16,8 @@
 </head>
 <body>
 
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Aller au contenu</a>
+
   <header class="nav" id="nav">
     <a href="index.html" class="nav__logo" aria-label="Accueil">SM<span class="nav__dot">.</span></a>
     <nav class="nav__links" id="navLinks" aria-label="Navigation principale">
@@ -34,7 +36,7 @@
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="booking" id="reserver">
       <div class="booking__head reveal">
         <p class="section__kicker" data-i18n="section.contact">04 — Contact</p>
@@ -111,6 +113,11 @@
 
   <footer class="footer">
     <span>© 2026 <span id="footerName">Sametone MBANI</span></span>
+    <nav class="footer__links" aria-label="Liens de pied de page">
+      <a href="index.html" data-i18n="nav.home">Accueil</a>
+      <a href="mentions-legales.html" data-i18n="footer.legal">Mentions légales</a>
+      <a href="confidentialite.html" data-i18n="footer.privacy">Confidentialité</a>
+    </nav>
     <span data-i18n="footer.rights">Tous droits réservés.</span>
   </footer>
 

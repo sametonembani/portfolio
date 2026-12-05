@@ -128,6 +128,8 @@ def build_page(project, prev_p, next_p, others):
 </head>
 <body>
 
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Aller au contenu</a>
+
   <header class="nav" id="nav">
     <a href="index.html" class="nav__logo" aria-label="Accueil">SM<span class="nav__dot">.</span></a>
     <nav class="nav__links" id="navLinks" aria-label="Navigation principale">
@@ -146,7 +148,7 @@ def build_page(project, prev_p, next_p, others):
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <!-- ============ EN-TÊTE DU PROJET ============ -->
     <section class="project-hero">
       <a class="project-back reveal" href="index.html#travaux">
@@ -241,6 +243,11 @@ def build_page(project, prev_p, next_p, others):
 
   <footer class="footer">
     <span>© 2026 {e(SITE["name"])}</span>
+    <nav class="footer__links" aria-label="Liens de pied de page">
+      <a href="index.html" data-i18n="nav.home">Accueil</a>
+      <a href="mentions-legales.html" data-i18n="footer.legal">Mentions légales</a>
+      <a href="confidentialite.html" data-i18n="footer.privacy">Confidentialité</a>
+    </nav>
     <span data-i18n="footer.rights">Tous droits réservés.</span>
   </footer>
 
@@ -264,10 +271,13 @@ def main():
         print("genere :", os.path.basename(out))
 
     # sitemap.xml
-    urls = [f'  <url><loc>{SITE["url"]}/</loc><priority>1.0</priority></url>']
+    urls = [f'  <url><loc>{SITE["url"]}/</loc><priority>1.0</priority></url>',
+            f'  <url><loc>{SITE["url"]}/reservation.html</loc><priority>0.9</priority></url>']
     for p in PROJECTS:
         urls.append(f'  <url><loc>{SITE["url"]}/projet-{p["slug"]}.html</loc>'
                     f'<priority>0.8</priority></url>')
+    for page in ("mentions-legales.html", "confidentialite.html"):
+        urls.append(f'  <url><loc>{SITE["url"]}/{page}</loc><priority>0.3</priority></url>')
     sitemap = ('<?xml version="1.0" encoding="UTF-8"?>\n'
                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                + "\n".join(urls) + "\n</urlset>\n")

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page introuvable — Sametone MBANI</title>
+  <meta name="description" content="Cette page n'existe pas ou a été déplacée. Retournez à l'accueil ou parcourez les réalisations de Sametone MBANI.">
+  <meta name="theme-color" content="#fafafa">
+  <meta name="robots" content="noindex, follow">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/icon-512.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Aller au contenu</a>
+
+  <header class="nav" id="nav">
+    <a href="/index.html" class="nav__logo" aria-label="Accueil">SM<span class="nav__dot">.</span></a>
+    <nav class="nav__links" id="navLinks" aria-label="Navigation principale">
+      <a href="/index.html#hero" data-i18n="nav.home">Accueil</a>
+      <a href="/index.html#travaux" data-i18n="nav.work">Réalisations</a>
+      <a href="/index.html#services" data-i18n="nav.services">Services</a>
+      <a href="/index.html#apropos" data-i18n="nav.about">À propos</a>
+      <a href="/reservation.html" class="nav__book" data-i18n="nav.book">Réserver</a>
+    </nav>
+    <div class="nav__right">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Changer de thème" aria-pressed="false">☾</button>
+      <button class="lang-toggle" id="langToggle" aria-label="Changer de langue / Switch language">FR&nbsp;|&nbsp;EN</button>
+      <button class="nav__burger" id="burger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section notfound">
+
+      <div class="lang-fr">
+        <p class="notfound__code">Erreur 404</p>
+        <h1 class="notfound__title">Cette page n'existe pas</h1>
+        <p class="notfound__text">
+          Le lien est peut-être ancien, ou l'adresse comporte une faute de frappe.
+          Tout le travail est à portée de clic : revenez à l'accueil ou parcourez les réalisations.
+        </p>
+        <div class="notfound__actions">
+          <a href="/index.html" class="hero__cta">
+            Revenir à l'accueil
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="/index.html#travaux" class="hero__cta hero__cta--ghost">Voir les réalisations</a>
+        </div>
+      </div>
+
+      <div class="lang-en">
+        <p class="notfound__code">Error 404</p>
+        <h1 class="notfound__title">This page does not exist</h1>
+        <p class="notfound__text">
+          The link may be outdated, or the address contains a typo. All the work is one click
+          away: head back home or browse the selected projects.
+        </p>
+        <div class="notfound__actions">
+          <a href="/index.html" class="hero__cta">
+            Back to home
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="/index.html#travaux" class="hero__cta hero__cta--ghost">View selected work</a>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Sametone MBANI</span>
+    <nav class="footer__links" aria-label="Liens de pied de page">
+      <a href="/index.html" data-i18n="nav.home">Accueil</a>
+      <a href="/mentions-legales.html" data-i18n="footer.legal">Mentions légales</a>
+      <a href="/confidentialite.html" data-i18n="footer.privacy">Confidentialité</a>
+    </nav>
+    <span data-i18n="footer.rights">Tous droits réservés.</span>
+  </footer>
+
+  <script src="/js/i18n.js"></script>
+</body>
+</html>

@@ -56,6 +56,8 @@
 </head>
 <body>
 
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Aller au contenu</a>
+
   <!-- ============ NAVIGATION ============ -->
   <header class="nav" id="nav">
     <a href="#hero" class="nav__logo" aria-label="Accueil">SM<span class="nav__dot">.</span></a>
@@ -75,7 +77,7 @@
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <!-- ============ HERO ============ -->
     <section class="hero" id="hero">
       <div class="hero__content">
@@ -98,10 +100,10 @@
       </div>
 
       <div class="filters reveal" role="group" aria-label="Filtres">
-        <button class="filter is-active" data-filter="all" data-i18n="filter.all">Tous</button>
-        <button class="filter" data-filter="campaign" data-i18n="filter.campaign">Campagnes</button>
-        <button class="filter" data-filter="event" data-i18n="filter.event">Événementiel</button>
-        <button class="filter" data-filter="culture" data-i18n="filter.culture">Culture</button>
+        <button class="filter is-active" data-filter="all" aria-pressed="true" data-i18n="filter.all">Tous</button>
+        <button class="filter" data-filter="campaign" aria-pressed="false" data-i18n="filter.campaign">Campagnes</button>
+        <button class="filter" data-filter="event" aria-pressed="false" data-i18n="filter.event">Événementiel</button>
+        <button class="filter" data-filter="culture" aria-pressed="false" data-i18n="filter.culture">Culture</button>
       </div>
 
       <div class="gallery" id="gallery"></div>
@@ -293,6 +295,42 @@
       </div>
     </section>
 
+    <!-- ============ FAQ ============ -->
+    <section class="section section--alt" id="faq">
+      <div class="section__head reveal">
+        <p class="section__kicker" data-i18n="section.faq">05 — FAQ</p>
+        <h2 class="section__title" data-i18n="faq.title">Questions fréquentes</h2>
+        <p class="section__sub" data-i18n="faq.sub">Les réponses aux questions qu'on me pose le plus souvent. Une autre question ? Écrivez-moi.</p>
+      </div>
+
+      <div class="faq reveal" id="faqList">
+        <details class="faq__item" open>
+          <summary data-i18n="faq.q1">Combien coûte une affiche ?</summary>
+          <p data-i18n="faq.a1">À partir de 7 500 FCFA pour une affiche publicitaire, selon le format et la complexité. Les packs (affiche + déclinaisons, campagne complète, identité) sont détaillés dans la section Services. Le devis est gratuit et sans engagement, sous 24 h.</p>
+        </details>
+        <details class="faq__item">
+          <summary data-i18n="faq.q2">Quels sont les délais ?</summary>
+          <p data-i18n="faq.a2">Première maquette sous 48 h après le brief. La livraison finale arrive en général 2 à 5 jours ouvrés après validation, selon le projet. En cas d'urgence, l'option « 48 h » permet d'accélérer (+30 %).</p>
+        </details>
+        <details class="faq__item">
+          <summary data-i18n="faq.q3">Comment se passent les retouches ?</summary>
+          <p data-i18n="faq.a3">Deux allers-retours de corrections sont inclus dans chaque prestation : textes, couleurs, composition, formats. Au-delà, chaque nouveau tour de corrections est facturé au temps passé, annoncé à l'avance.</p>
+        </details>
+        <details class="faq__item">
+          <summary data-i18n="faq.q4">Quels fichiers vais-je recevoir ?</summary>
+          <p data-i18n="faq.a4">Pour l'impression : un fichier CMJN 300 dpi prêt pour l'imprimeur. Pour le web et les réseaux : des versions JPG/PNG adaptées à chaque plateforme. Les fichiers sources (PSD/AI) sont disponibles en option (+5 000 FCFA).</p>
+        </details>
+        <details class="faq__item">
+          <summary data-i18n="faq.q5">Quels moyens de paiement acceptez-vous ?</summary>
+          <p data-i18n="faq.a5">Airtel Money, Moov Money et virement. Un acompte de 50 % est demandé à la commande, le solde à la livraison des fichiers finaux. Un reçu vous est envoyé pour chaque paiement.</p>
+        </details>
+        <details class="faq__item">
+          <summary data-i18n="faq.q6">Travaillez-vous en dehors de Brazzaville ?</summary>
+          <p data-i18n="faq.a6">Oui. Tout se fait à distance : le brief par téléphone ou WhatsApp, les maquettes par e-mail, les fichiers livrés en téléchargement. Je travaille avec des clients partout, en français comme en anglais.</p>
+        </details>
+      </div>
+    </section>
+
     <!-- ============ RÉSERVER — APPEL À L'ACTION FINAL ============ -->
     <section class="section" id="reserver">
       <div class="final reveal">
@@ -381,7 +419,10 @@
     <span>© 2026 <span id="footerName">Sametone MBANI</span></span>
     <nav class="footer__links" aria-label="Liens de pied de page">
       <a href="#contact" data-i18n="footer.contact">Contact</a>
+      <a href="#faq" data-i18n="footer.faq">FAQ</a>
       <a href="reservation.html" data-i18n="nav.book">Réserver</a>
+      <a href="mentions-legales.html" data-i18n="footer.legal">Mentions légales</a>
+      <a href="confidentialite.html" data-i18n="footer.privacy">Confidentialité</a>
       <a href="mailto:sametonembani@gmail.com">E-mail</a>
       <a href="https://wa.me/242064207628" target="_blank" rel="noopener">WhatsApp</a>
     </nav>
@@ -389,7 +430,7 @@
   </footer>
 
   <!-- ============ VISIONNEUSE ============ -->
-  <div class="lightbox" id="lightbox" hidden>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
     <button class="lightbox__close" id="lightboxClose" aria-label="Fermer">×</button>
     <button class="lightbox__prev" id="lightboxPrev" aria-label="Précédent">‹</button>
     <figure class="lightbox__figure">
