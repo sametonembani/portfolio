@@ -41,6 +41,13 @@
     img.alt = p.alt || p.title.fr;
     img.width = p.w;
     img.height = p.h;
+    // Variantes légères (tools/optimize_images.py) : le carrousel reste net sans peser lourd
+    img.srcset = [480, 900]
+      .filter((w) => p.w > w)
+      .map((w) => `${p.src.replace(/\.webp$/, `-${w}.webp`)} ${w}w`)
+      .concat(`${p.src} ${p.w}w`)
+      .join(", ");
+    img.sizes = "(min-width: 900px) 220px, 40vw";
     img.decoding = "async";
     img.loading = i < 3 ? "eager" : "lazy";
 

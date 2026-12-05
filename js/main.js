@@ -152,6 +152,17 @@ function initCardTilt(card) {
 }
 
 /* Ratio d'affichage de la vignette, borné pour garder une grille lisible */
+// Variantes légères générées par tools/optimize_images.py (480 / 900 / 1400 px).
+const VARIANT_WIDTHS = [480, 900, 1400];
+function srcsetFor(poster) {
+  const stem = poster.src.replace(/\.webp$/, "");
+  const parts = VARIANT_WIDTHS.filter((w) => poster.w > w).map(
+    (w) => `${stem}-${w}.webp ${w}w`
+  );
+  parts.push(`${poster.src} ${poster.w}w`);
+  return parts.join(", ");
+}
+
 function cardRatio(poster) {
   const r = poster.w && poster.h ? poster.w / poster.h : 1;
   if (r > 1.2) return "4 / 3";
@@ -181,7 +192,7 @@ function renderGallery() {
       <div class="card__media" style="aspect-ratio:${cardRatio(poster)}">
         <span class="card__num">${num}</span>
         <span class="card__badge">${categoryLabel}</span>
-        <img src="${poster.src}" alt="${poster.alt || poster.title[lang]}"
+        <img src="${poster.src}" srcset="${srcsetFor(poster)}" sizes="(min-width: 1100px) 33vw, (min-width: 700px) 48vw, 92vw" alt="${poster.alt || poster.title[lang]}"
              width="${poster.w}" height="${poster.h}" loading="lazy" decoding="async"
              onerror="this.remove()">
       </div>
@@ -237,6 +248,8 @@ function updateLightbox() {
   const poster = visiblePosters[currentIndex];
   if (!poster) return;
   lightboxImg.src = poster.src;
+  lightboxImg.srcset = srcsetFor(poster);
+  lightboxImg.sizes = "92vw";
   lightboxImg.alt = poster.alt || poster.title[lang];
   lightboxTitle.textContent = poster.title[lang];
   lightboxMeta.textContent = `${poster.client[lang]} · ${poster.year}`;

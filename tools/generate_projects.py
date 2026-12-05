@@ -35,6 +35,19 @@ def image_size(filename):
         _size_cache[filename] = fallback
     return _size_cache[filename]
 
+
+VARIANT_WIDTHS = (480, 900, 1400)
+
+
+def srcset(filename, width):
+    """srcset des variantes créées par tools/optimize_images.py."""
+    stem = os.path.splitext(filename)[0]
+    parts = [f"assets/posters/{stem}-{w}.webp {w}w"
+             for w in VARIANT_WIDTHS if width > w]
+    parts.append(f"assets/posters/{filename} {width}w")
+    return ", ".join(parts)
+
+
 with open(DATA, encoding="utf-8") as f:
     conf = json.load(f)
 
@@ -73,6 +86,7 @@ def build_page(project, prev_p, next_p, others):
         others_html += (
             f'<a class="project__other" href="projet-{o["slug"]}.html">'
             f'<div class="project__other-media"><img src="assets/posters/{o["cover"]}" '
+            f'srcset="{srcset(o["cover"], o_w)}" sizes="(min-width: 900px) 240px, 30vw" '
             f'alt="{e(o["alt"]["fr"])}" loading="lazy" width="{o_w}" height="{o_h}"></div>'
             f'<span class="project__other-title lang-fr">{e(o["title"]["fr"])}</span>'
             f'<span class="project__other-title lang-en">{e(o["title"]["en"])}</span>'
@@ -158,7 +172,7 @@ def build_page(project, prev_p, next_p, others):
       </p>
 
       <figure class="project-hero__cover reveal">
-        <img src="assets/posters/{cover}" alt="{e(project["alt"]["fr"])}" width="{cover_w}" height="{cover_h}" fetchpriority="high">
+        <img src="assets/posters/{cover}" srcset="{srcset(cover, cover_w)}" sizes="(min-width: 900px) 760px, 92vw" alt="{e(project["alt"]["fr"])}" width="{cover_w}" height="{cover_h}" fetchpriority="high">
       </figure>
     </section>
 

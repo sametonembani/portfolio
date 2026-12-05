@@ -19,6 +19,7 @@ Portofolio/
 │   └── main.js           ← galerie, filtres, visionneuse, formulaire + LISTE DES AFFICHES
 ├── data/projects.json    ← CONTENU des pages détail (titres, textes, livrables, outils)
 ├── tools/generate_projects.py  ← génère les pages détail depuis projects.json
+├── tools/optimize_images.py    ← génère les variantes WebP légères (480/900/1400 px)
 └── assets/
     ├── favicon-32.png    ← icône onglet navigateur
     ├── apple-touch-icon.png
@@ -40,11 +41,17 @@ Portofolio/
    `client`, `year`, `category` (`campaign` | `event` | `culture`), `w` / `h`.
 
 3. **Ajouter une affiche**
-   - Déposez l'image dans `assets/posters/`
+   - Déposez l'image dans `assets/posters/` (JPG ou PNG, 1800 px de large suffisent)
    - Convertissez-la en WebP pour la vitesse :
      ```powershell
      python -c "from PIL import Image; im=Image.open('image.jpg').convert('RGB'); im.thumbnail((1800,1800)); im.save('image.webp','WEBP',quality=88)"
      ```
+   - Générez les variantes légères (indispensable pour le mobile) :
+     ```powershell
+     python tools/optimize_images.py
+     ```
+     Cela crée `image-480.webp`, `image-900.webp`, `image-1400.webp`. Le site les
+     sert automatiquement via `srcset` selon la taille de l'écran.
    - Ajoutez une entrée dans `POSTERS` avec ses dimensions (`w` / `h`)
    - Ajoutez le projet dans `data/projects.json` puis lancez le générateur
 
