@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://imaginative-cajeta-23c795.netlify.app/sitemap.xml
+Sitemap: https://portfolio-rust-mu.vercel.app/sitemap.xml

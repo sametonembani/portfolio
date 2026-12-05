@@ -68,13 +68,18 @@ Et redéployez le dossier sur Netlify.
 
 ## Formulaire de contact
 
-Le formulaire utilise **Netlify Forms** (gratuit, sans code serveur) :
-les messages arrivent dans votre tableau de bord Netlify →
-**Site → Forms**. Vous pouvez aussi activer une notification par e-mail.
+Le formulaire utilise **FormSubmit** (gratuit, sans compte ni serveur) :
+chaque demande est envoyée par e-mail sur `sametonembani@gmail.com`.
 
-⚠️ Le formulaire ne fonctionne **que sur le site déployé** (pas en
-double-cliquant `index.html`). Les messages sont stockés dans le tableau
-de bord Netlify.
+- Le point d'envoi est la constante `FORM_ENDPOINT` dans `js/main.js`
+  (`https://formsubmit.co/ajax/…`). L'attribut `action` du `<form>` de
+  `index.html` pointe vers le même service, ce qui fait fonctionner le
+  formulaire même sans JavaScript.
+- Le champ piège `_honey` remplace l'ancien honeypot Netlify (anti-robots).
+- ⚠️ Le **premier envoi** déclenche un e-mail d'activation de FormSubmit :
+  cliquez une fois sur le lien qu'il contient, ensuite tout arrive normalement.
+- Pour changer d'adresse de réception : remplacez l'e-mail dans
+  `js/main.js`, `js/booking.js`, et dans l'attribut `action` des deux formulaires.
 
 ## Navigation & ordre de la page d'accueil
 
@@ -133,8 +138,8 @@ Page autonome : choix de la prestation, d'un jour (12 prochains jours ouvrés,
 dimanche exclu) et d'une heure (09:00, 10:30, 12:00, 14:30, 16:00, 17:30),
 puis coordonnées. Le récapitulatif se met à jour en direct.
 
-- **Sur le site déployé** : la demande part dans **Netlify Forms**
-  (formulaire `rendez-vous` → tableau de bord Netlify → Forms).
+- **Sur le site déployé** : la demande part par e-mail via **FormSubmit**
+  (même service que le formulaire de contact).
 - **En local (double-clic)** : l'envoi bascule automatiquement sur WhatsApp
   avec le message pré-rempli (nom, pack, créneau, précisions).
 - Le lien « Confirmer sur WhatsApp » reste disponible dans tous les cas.
@@ -159,13 +164,24 @@ et boutons masqués, affiches en 3 colonnes).
 
 ## Mettre en ligne
 
-Le site fonctionne en double-cliquant `index.html`, mais pour que des clients
-le voient il faut l'héberger : Netlify, Vercel, GitHub Pages ou un hébergeur
-classique (OVH, o2switch…). Gratuit sur Netlify : glissez le dossier
-`Portofolio` sur netlify.com/drop.
+Le site est hébergé sur **Vercel** et déployé automatiquement :
 
-⚠️ Le chemin de `assets/og-image.jpg` dans `index.html` doit être préfixé par
-`https://votre-domaine` pour que l'aperçu de partage fonctionne partout.
+- Dépôt GitHub : `github.com/sametonembani/portfolio`
+- Site : `https://portfolio-rust-mu.vercel.app`
+- Chaque `git push` sur la branche `main` redéploie le site en ~20 secondes.
+
+```powershell
+git add -A
+git commit -m "Description de la modification"
+git push
+```
+
+Les fichiers `assets/posters/_original/` (30 Mo d'originaux) sont exclus par
+`.gitignore` : ils restent sur le Bureau et ne partent ni sur GitHub ni en ligne.
+
+⚠️ Le domaine du site apparaît dans `canonical`, les balises Open Graph, le
+JSON-LD, `sitemap.xml` et `robots.txt`. En cas de changement de domaine
+(ex. achat d'un `.com`), remplacez `portfolio-rust-mu.vercel.app` partout.
 
 ## Fonctionnalités
 

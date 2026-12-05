@@ -266,6 +266,9 @@ document.addEventListener("keydown", (e) => {
 const form = document.getElementById("contactForm");
 const formStatus = document.getElementById("formStatus");
 
+// Envoi des demandes par e-mail via FormSubmit (aucun serveur à maintenir).
+const FORM_ENDPOINT = "https://formsubmit.co/ajax/sametonembani@gmail.com";
+
 function setStatus(state, key) {
   if (!formStatus) return;
   formStatus.dataset.state = state;
@@ -280,12 +283,13 @@ if (form) {
     setStatus("pending", "form.sending");
 
     try {
-      const res = await fetch("/", {
+      const res = await fetch(FORM_ENDPOINT, {
         method: "POST",
-        headers: { "Content-Type": "application/x-www-form-urlencoded" },
-        body: new URLSearchParams(new FormData(form)).toString(),
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify(Object.fromEntries(new FormData(form))),
       });
-      if (!res.ok) throw new Error("HTTP " + res.status);
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || String(data.success) !== "true") throw new Error("HTTP " + res.status);
       form.reset();
       setStatus("ok", "form.success");
     } catch (err) {

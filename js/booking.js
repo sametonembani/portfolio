@@ -1,6 +1,6 @@
 /* ============================================================
    RENDEZ-VOUS — choix du créneau puis envoi
-   · Sur Netlify : POST vers Netlify Forms (formulaire "rendez-vous")
+   · En ligne : POST vers FormSubmit (e-mail, sans serveur)
    · En local (file://) : bascule automatique sur WhatsApp pré-rempli
    ============================================================ */
 (function () {
@@ -10,6 +10,7 @@
   if (!form) return;
 
   var WA_NUMBER = "242064207628";
+  var FORM_ENDPOINT = "https://formsubmit.co/ajax/sametonembani@gmail.com";
   var TIMES = ["09:00", "10:30", "12:00", "14:30", "16:00", "17:30"];
   var DAY_COUNT = 12;
 
@@ -185,7 +186,7 @@
 
     updateSummary();
 
-    // Ouverture directe depuis le disque : Netlify Forms n'est pas disponible
+    // Ouverture directe depuis le disque : aucun service d'envoi n'est disponible
     if (location.protocol === "file:") {
       setStatus("ko", "bk.fail");
       window.open(waUrl(), "_blank");
@@ -196,12 +197,13 @@
     setStatus("pending", "form.sending");
 
     try {
-      var res = await fetch("/", {
+      var res = await fetch(FORM_ENDPOINT, {
         method: "POST",
-        headers: { "Content-Type": "application/x-www-form-urlencoded" },
-        body: new URLSearchParams(new FormData(form)).toString(),
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify(Object.fromEntries(new FormData(form))),
       });
-      if (!res.ok) throw new Error("HTTP " + res.status);
+      var data = await res.json().catch(function () { return {}; });
+      if (!res.ok || String(data.success) !== "true") throw new Error("HTTP " + res.status);
       setStatus("ok", "bk.ok");
       form.reset();
       resetSelection();
