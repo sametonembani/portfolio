@@ -71,7 +71,7 @@ Puis régénérez les pages :
 ```powershell
 python tools/generate_projects.py
 ```
-Et redéployez le dossier sur Netlify.
+Puis publiez la mise � jour (voir � Mise � jour en ligne � ci-dessous).
 
 ## Formulaire de contact
 
@@ -82,7 +82,7 @@ chaque demande est envoyée par e-mail sur `sametonembani@gmail.com`.
   (`https://formsubmit.co/ajax/…`). L'attribut `action` du `<form>` de
   `index.html` pointe vers le même service, ce qui fait fonctionner le
   formulaire même sans JavaScript.
-- Le champ piège `_honey` remplace l'ancien honeypot Netlify (anti-robots).
+- Un champ pi??ge `_honey` (cach?) prot??ge contre les robots.
 - ⚠️ Le **premier envoi** déclenche un e-mail d'activation de FormSubmit :
   cliquez une fois sur le lien qu'il contient, ensuite tout arrive normalement.
 - Pour changer d'adresse de réception : remplacez l'e-mail dans
@@ -195,7 +195,7 @@ JSON-LD, `sitemap.xml` et `robots.txt`. En cas de changement de domaine
 - Bilingue FR/EN (mémorisé au rechargement)
 - Galerie filtrée par catégorie + 10 pages détail de projet
 - Visionneuse plein écran (clic, flèches ← →, Échap)
-- Formulaire de contact (Netlify Forms) + grille tarifaire 5 packs + export PDF
+- Formulaire de contact (FormSubmit) + grille tarifaire 5 packs + export PDF
 - Prise de rendez-vous en ligne (créneaux) + repli WhatsApp automatique
 - Responsive + menu mobile
 - Animations au scroll (désactivées si « réduction des mouvements »)
