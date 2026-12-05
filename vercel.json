@@ -1,7 +1,3 @@
 {
-  "cleanUrls": true,
-  "trailingSlash": false,
-  "rewrites": [
-    { "source": "/google8551abea78d008dd.html", "destination": "/google8551abea78d008dd.html" }
-  ]
+  "trailingSlash": false
 }
