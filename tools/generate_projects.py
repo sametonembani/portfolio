@@ -252,6 +252,7 @@ def build_page(project, prev_p, next_p, others):
   </footer>
 
   <script src="js/i18n.js"></script>
+  <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
 """
