@@ -787,6 +787,15 @@ textarea.form__input { resize: vertical; min-height: 130px; }
 .contact-side { background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); padding: 2rem; }
 .contact-side .contact__email { margin-top: 1rem; font-size: clamp(1rem, 2vw, 1.2rem); }
 .contact-side .contact__phone { display: block; margin-top: .85rem; }
+.contact__vcard {
+  display: inline-flex; align-items: center; gap: .5rem;
+  margin-top: 1rem; padding: .65rem 1.1rem;
+  border: 1px solid var(--ink); border-radius: 999px;
+  font-size: .88rem; font-weight: 600;
+  transition: background .25s, color .25s, border-color .25s;
+}
+.contact__vcard:hover { background: var(--ink); color: var(--bg); }
+.contact__vcard svg { flex: none; }
 .contact-side .contact__social { margin-top: 1.75rem; padding-top: 1.5rem; border-top: 1px solid var(--line); justify-content: flex-start; gap: 1.5rem; }
 
 /* ============================================================

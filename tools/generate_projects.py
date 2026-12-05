@@ -120,6 +120,9 @@ def build_page(project, prev_p, next_p, others):
   <meta name="twitter:description" content="{e(project["result"]["fr"][:150])}">
   <meta name="twitter:image" content="{cover_url}">
   <link rel="canonical" href="{url}">
+  <link rel="alternate" hreflang="fr" href="{url}?lang=fr">
+  <link rel="alternate" hreflang="en" href="{url}?lang=en">
+  <link rel="alternate" hreflang="x-default" href="{url}">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

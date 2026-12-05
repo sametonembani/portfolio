@@ -41,6 +41,8 @@ const I18N = {
     "contact.direct": "Ou contactez-moi directement",
     "contact.text": "Vous avez un projet d'affiche, de campagne ou d'identité ? Écrivez-moi, je réponds rapidement.",
     "contact.whatsapp": "WhatsApp",
+    "contact.vcard": "Save my contact",
+    "contact.vcard": "Ajouter mes contacts",
     "footer.rights": "Tous droits réservés.",
     "footer.legal": "Mentions légales",
     "footer.privacy": "Confidentialité",
@@ -414,6 +416,16 @@ const I18N = {
 
 let lang = localStorage.getItem("portfolio-lang")
   || ((navigator.language || "fr").startsWith("en") ? "en" : "fr");
+
+/* Permet de forcer la langue par URL (?lang=fr ou ?lang=en) —
+   utilisé par les balises hreflang pour le référencement. */
+(() => {
+  const param = new URLSearchParams(location.search).get("lang");
+  if (param === "fr" || param === "en") {
+    lang = param;
+    localStorage.setItem("portfolio-lang", lang);
+  }
+})();
 
 function t(key) {
   return (I18N[lang] && I18N[lang][key]) || I18N.fr[key] || key;

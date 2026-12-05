@@ -358,11 +358,8 @@ document.addEventListener("langchange", () => {
 /* ---------------------------------------------------------
    6) VERSION PDF (impression)
 --------------------------------------------------------- */
-const printBtn = document.getElementById("printPortfolio");
-if (printBtn) {
-  // Ouvre la boîte d'impression : « Enregistrer au format PDF »
-  printBtn.addEventListener("click", () => window.print());
-}
+/* (le bouton « Télécharger le portfolio » est désormais un lien direct
+   vers assets/portfolio-sametone-mbani.pdf — plus de gestion JS nécessaire) */
 
 /* ---------------------------------------------------------
    7) LANGUE
