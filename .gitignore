@@ -1,0 +1,10 @@
+# Originaux haute résolution (30 Mo) — sauvegarde locale sur le Bureau, pas dans git
+assets/posters/_original/
+
+# Fichiers système / éditeurs
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/
+.vscode/
+.idea/

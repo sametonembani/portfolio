@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="bk.title">Réserver un créneau — Sametone MBANI</title>
+  <meta name="description" content="Réservez un créneau de 30 minutes avec Sametone MBANI, designer graphique : affiche, campagne, identité visuelle.">
+  <meta name="theme-color" content="#fafafa">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="assets/icon-512.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="nav" id="nav">
+    <a href="index.html" class="nav__logo" aria-label="Accueil">SM<span class="nav__dot">.</span></a>
+    <nav class="nav__links" id="navLinks" aria-label="Navigation principale">
+      <a href="index.html#hero" data-i18n="nav.home">Accueil</a>
+      <a href="index.html#travaux" data-i18n="nav.work">Réalisations</a>
+      <a href="index.html#services" data-i18n="nav.services">Services</a>
+      <a href="index.html#apropos" data-i18n="nav.about">À propos</a>
+      <a href="reservation.html" class="nav__book is-active" data-i18n="nav.book">Réserver</a>
+    </nav>
+    <div class="nav__right">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Changer de thème" aria-pressed="false">☾</button>
+      <button class="lang-toggle" id="langToggle" aria-label="Changer de langue / Switch language">FR&nbsp;|&nbsp;EN</button>
+      <button class="nav__burger" id="burger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="booking" id="reserver">
+      <div class="booking__head reveal">
+        <p class="section__kicker" data-i18n="section.contact">04 — Contact</p>
+        <h1 class="section__title" data-i18n="bk.title">Réserver un créneau</h1>
+        <p class="section__sub" data-i18n="bk.lead">30 minutes pour parler de votre projet — appel, WhatsApp ou visio. Je confirme le créneau sous 24 h.</p>
+        <p class="booking__hint" data-i18n="bk.hint">Les créneaux sont en heure de Brazzaville (GMT+1).</p>
+      </div>
+
+      <form class="booking__grid" id="bookingForm" name="rendez-vous" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+        <input type="hidden" name="form-name" value="rendez-vous">
+        <p class="form__hp">
+          <label>Ne pas remplir ce champ si vous êtes humain : <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+        </p>
+        <input type="hidden" name="prestation" id="fPack">
+        <input type="hidden" name="jour" id="fDay">
+        <input type="hidden" name="heure" id="fTime">
+
+        <div class="booking__panel reveal">
+          <div class="step">
+            <span class="step__label" data-i18n="bk.step1">01 — Prestation</span>
+            <div class="chips" id="packChips" role="group" aria-label="Prestation">
+            <button type="button" class="chip" data-pack="pack.2" data-slug="affiche-plus" data-i18n="pack.2.name"></button>
+            <button type="button" class="chip" data-pack="pack.1" data-slug="affiche" data-i18n="pack.1.name"></button>
+            <button type="button" class="chip" data-pack="pack.3" data-slug="campagne" data-i18n="pack.3.name"></button>
+            <button type="button" class="chip" data-pack="pack.4" data-slug="social" data-i18n="pack.4.name"></button>
+            <button type="button" class="chip" data-pack="pack.5" data-slug="identite" data-i18n="pack.5.name"></button>
+            </div>
+          </div>
+
+          <div class="step">
+            <span class="step__label" data-i18n="bk.step2">02 — Jour</span>
+            <div class="days" id="days" role="group" aria-label="Jour"></div>
+          </div>
+
+          <div class="step">
+            <span class="step__label" data-i18n="bk.step3">03 — Heure</span>
+            <div class="times" id="times" role="group" aria-label="Heure"></div>
+          </div>
+
+          <div class="step step--last">
+            <span class="step__label" data-i18n="bk.step4">04 — Vos coordonnées</span>
+            <div class="form__row">
+              <label class="form__field">
+                <span class="form__label" data-i18n="bk.name.label">Nom</span>
+                <input class="form__input" type="text" name="nom" autocomplete="name" required>
+              </label>
+              <label class="form__field">
+                <span class="form__label" data-i18n="bk.contact.label">WhatsApp ou e-mail</span>
+                <input class="form__input" type="text" name="contact" autocomplete="email" required>
+              </label>
+            </div>
+            <label class="form__field form__field--full">
+              <span class="form__label" data-i18n="bk.message.label">Précisions (format, deadline, budget…)</span>
+              <textarea class="form__input" name="message" rows="4"></textarea>
+            </label>
+          </div>
+        </div>
+
+        <aside class="booking__panel booking__summary reveal">
+          <span class="step__label" data-i18n="bk.summary">Votre créneau</span>
+          <p class="summary__slot" id="summarySlot">—</p>
+          <p class="summary__note" data-i18n="bk.none">Choisissez un jour et une heure.</p>
+
+          <button class="btn btn--solid summary__btn" type="submit" id="bookingSubmit" data-i18n="bk.submit">Confirmer le rendez-vous</button>
+          <a class="btn btn--ghost" id="waFallback" href="https://wa.me/242064207628" target="_blank" rel="noopener" data-i18n="bk.wa">Confirmer sur WhatsApp</a>
+
+          <p class="form__status" id="bookingStatus" role="status"></p>
+        </aside>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 <span id="footerName">Sametone MBANI</span></span>
+    <span data-i18n="footer.rights">Tous droits réservés.</span>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/booking.js" defer></script>
+</body>
+</html>

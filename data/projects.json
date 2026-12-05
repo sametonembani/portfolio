@@ -1,0 +1,269 @@
+{
+  "site": {
+    "url": "https://imaginative-cajeta-23c795.netlify.app",
+    "name": "Sametone MBANI",
+    "title": "Sametone MBANI — Designer graphique"
+  },
+  "projects": [
+    {
+      "slug": "arkeos-1",
+      "cover": "Arkeos-1.webp",
+      "category": "campaign",
+      "year": "2025",
+      "title": { "fr": "Arkeos I", "en": "Arkeos I" },
+      "client": { "fr": "Campagne Arkeos", "en": "Arkeos campaign" },
+      "alt": { "fr": "Affiche de la campagne Arkéos, version 1", "en": "Arkéos campaign poster, version 1" },
+      "brief": {
+        "fr": "Arkéos cherchait à faire connaître sa nouvelle offre de formation alors que son identité de marque n'était pas encore stabilisée. Cible : de jeunes adultes en reconversion professionnelle, très difficiles à toucher avec une affiche classique.",
+        "en": "Arkéos wanted to promote a new training offer while its brand identity was not yet fully settled. Target: young adults in career change, a very hard audience to reach with a classic poster."
+      },
+      "idea": {
+        "fr": "J'ai construit une affiche très typographique, organisée autour d'une promesse unique et d'une structure verticale claire qui guide l'œil de haut en bas. Un seul message, une seule action : comprendre, puis contacter.",
+        "en": "I built a strongly typographic poster organised around a single promise and a clear vertical structure that guides the eye from top to bottom. One message, one action: understand, then get in touch."
+      },
+      "result": {
+        "fr": "Le message principal se lit en moins de deux secondes, même à vingt mètres. Le visuel a été décliné pour l'affichage urbain, les flyers et les réseaux sociaux.",
+        "en": "The main message is readable in under two seconds, even from twenty metres away. The visual was adapted for outdoor advertising, flyers and social media."
+      },
+      "deliverables": {
+        "fr": ["Affiche 4×3", "Déclinaison carrée 1080×1080", "Flyer A5", "Story Instagram"],
+        "en": ["4×3 poster", "Square 1080×1080 adaptation", "A5 flyer", "Instagram story"]
+      },
+      "tools": ["Adobe Illustrator", "Adobe Photoshop", "Adobe InDesign"]
+    },
+    {
+      "slug": "arkeos-2",
+      "cover": "Arkeos-2.webp",
+      "category": "campaign",
+      "year": "2025",
+      "title": { "fr": "Arkeos II", "en": "Arkeos II" },
+      "client": { "fr": "Campagne Arkeos", "en": "Arkéos campaign" },
+      "alt": { "fr": "Affiche de la campagne Arkéos, version 2", "en": "Arkéos campaign poster, version 2" },
+      "brief": {
+        "fr": "Deuxième version de la campagne, pensée pour un public différent : publicités en ligne et formats sociaux où le temps de lecture est très court. Le message devait être condensé sans être trop simplifié.",
+        "en": "A second version of the campaign, designed for a different audience: online ads and social formats where reading time is very short. The message had to be condensed without being oversimplified."
+      },
+      "idea": {
+        "fr": "J'ai inversé la hiérarchie : le titre devient le visuel. La couleur d'accent utilisée sur la première version sert de fil conducteur, ce qui crée une collection cohérente entre les deux affiches.",
+        "en": "I reversed the hierarchy: the headline becomes the image. The accent colour used on the first version becomes a thread linking both posters, creating a consistent collection."
+      },
+      "result": {
+        "fr": "Les deux visuels fonctionnent comme un ensemble, ce qui renforce la mémorisation de la marque et facilite leur utilisation conjointe sur une même campagne.",
+        "en": "Both visuals work as a set, strengthening brand recall and making them easy to use together within a single campaign."
+      },
+      "deliverables": {
+        "fr": ["Affiche 4×3", "Bannière 1456×816", "Déclinaison 1080×1920"],
+        "en": ["4×3 poster", "Banner 1456×816", "1080×1920 adaptation"]
+      },
+      "tools": ["Adobe Illustrator", "Adobe Photoshop"]
+    },
+    {
+      "slug": "azasa",
+      "cover": "AZASA.webp",
+      "category": "campaign",
+      "year": "2025",
+      "title": { "fr": "AZASA", "en": "AZASA" },
+      "client": { "fr": "Marque AZASA", "en": "AZASA brand" },
+      "alt": { "fr": "Affiche publicitaire pour la marque AZASA", "en": "Advertising poster for the AZASA brand" },
+      "brief": {
+        "fr": "AZASA est une marque jeune qui devait se différencier immédiatement sur un marché très concurrentiel. Il fallait construire une identité d'affiche reconnaissable, capable de fonctionner seule, sans logotype apparent.",
+        "en": "AZASA is a young brand that had to stand out immediately in a highly competitive market. The poster identity had to be recognisable and work on its own, without showing a logo."
+      },
+      "idea": {
+        "fr": "Le parti pris est typographique : lettrage condensé, contraste noir et blanc, une ou deux couleurs d'accent. La composition est construite sur une grille stricte afin d'obtenir une présence solide à petite comme à grande échelle.",
+        "en": "The approach is typographic: condensed letterforms, black and white contrast, one or two accent colours. The composition follows a strict grid to stay strong at both small and large sizes."
+      },
+      "result": {
+        "fr": "L'affiche fonctionne sans mention de marque visible : c'est le style qui porte l'identité. Le système est réutilisable pour toute une série de visuels.",
+        "en": "The poster works without any visible brand mention: the style carries the identity. The system can be reused across a whole series of visuals."
+      },
+      "deliverables": {
+        "fr": ["Affiche 4×3", "Système de déclinaisons", "Template social media"],
+        "en": ["4×3 poster", "Adaptation system", "Social media template"]
+      },
+      "tools": ["Adobe Illustrator", "Adobe InDesign"]
+    },
+    {
+      "slug": "ecommerce",
+      "cover": "ecom-rev-fi.webp",
+      "category": "campaign",
+      "year": "2024",
+      "title": { "fr": "E-Commerce", "en": "E-Commerce" },
+      "client": { "fr": "Projet e-commerce", "en": "E-commerce project" },
+      "alt": { "fr": "Affiche pour un projet e-commerce", "en": "Poster for an e-commerce project" },
+      "brief": {
+        "fr": "Un entrepreneur voulait lancer sa boutique en ligne et avait besoin d'un visuel de confiance : son offre était bonne, mais personne ne le connaissait. L'affiche devait expliquer la valeur de l'accompagnement, pas seulement le prix.",
+        "en": "An entrepreneur wanted to launch his online store and needed a visual that conveys trust: his offer was good but nobody knew him. The poster had to explain the value of support, not just the price."
+      },
+      "idea": {
+        "fr": "J'ai découpé l'information en trois piliers lisibles : les bases, les fournisseurs, la vente. Des blocs courts, une hiérarchie claire et un code couleur sobre pour que le lecteur comprenne l'offre en un coup d'œil.",
+        "en": "I split the information into three readable pillars: the basics, suppliers, sales. Short blocks, a clear hierarchy and a restrained colour code so the offer is understood at a glance."
+      },
+      "result": {
+        "fr": "L'affiche sert de support de communication pour la boutique et pour les réseaux : elle explique l'offre et donne envie d'en savoir plus.",
+        "en": "The poster acts as a communication support for the store and social media: it explains the offer and makes people want to know more."
+      },
+      "deliverables": {
+        "fr": ["Affiche 4×3", "Visuel réseaux sociaux", "Bannière e-mail"],
+        "en": ["4×3 poster", "Social media visual", "Email banner"]
+      },
+      "tools": ["Adobe Illustrator", "Adobe Photoshop"]
+    },
+    {
+      "slug": "film-venin",
+      "cover": "film-venin.webp",
+      "category": "culture",
+      "year": "2024",
+      "title": { "fr": "Film Venin", "en": "Venin (film)" },
+      "client": { "fr": "Affiche de film", "en": "Film poster" },
+      "alt": { "fr": "Affiche du film Venin", "en": "Poster for the film Venin" },
+      "brief": {
+        "fr": "Affiche officielle d'un film indépendant. Le genre du film impose son code visuel : sombre, tendu, dérangeant. L'enjeu était de créer la tension sans montrer d'image spoiler.",
+        "en": "Official poster for an independent film. The genre dictates its visual code: dark, tense, unsettling. The challenge was to create tension without revealing spoilers."
+      },
+      "idea": {
+        "fr": "Traitement graphique minimaliste : un fond sombre, un sujet silhouetté, un titre placé bas pour laisser respirer l'image. Le contraste photographique fait tout le travail.",
+        "en": "A minimalist graphic treatment: a dark background, a silhouetted subject, a title placed low to let the image breathe. Photographic contrast does all the work."
+      },
+      "result": {
+        "fr": "L'affiche installe le ton du film dès le premier regard et reste lisible sur un mur de cinéma comme sur un écran de téléphone.",
+        "en": "The poster establishes the tone of the film at first glance and stays readable on a cinema wall as well as on a phone screen."
+      },
+      "deliverables": {
+        "fr": ["Affiche officielle 2×3", "Version paysage", "Bande-annonce verticale"],
+        "en": ["Official 2×3 poster", "Landscape version", "Vertical trailer frame"]
+      },
+      "tools": ["Adobe Photoshop", "Adobe Illustrator"]
+    },
+    {
+      "slug": "foot",
+      "cover": "FOOT-2.webp",
+      "category": "event",
+      "year": "2024",
+      "title": { "fr": "Foot", "en": "Football" },
+      "client": { "fr": "Événement sportif", "en": "Sports event" },
+      "alt": { "fr": "Affiche pour un événement de football", "en": "Poster for a football event" },
+      "brief": {
+        "fr": "Annonce d'un événement sportif dans un environnement saturé d'autres affiches concurrentes. Il fallait se démarquer dès le premier regard, sans dépendre du logo de l'équipe.",
+        "en": "Promotion of a sports event in an environment crowded with competing posters. The design had to stand out at first glance, without relying on the team logo."
+      },
+      "idea": {
+        "fr": "La composition repose sur un cadrage serré et une palette franche. Le texte est réduit à l'essentiel : date, lieu, et une ligne d'appel. Tout le reste est laissé à l'image.",
+        "en": "The composition relies on a tight crop and a bold palette. The text is reduced to essentials: date, venue and one call to action. Everything else is left to the image."
+      },
+      "result": {
+        "fr": "L'affiche reste identifiable même vue de loin ou en vignette dans un fil d'actualité, ce qui est essentiel pour un événement sportif.",
+        "en": "The poster stays identifiable even from a distance or as a small thumbnail in a news feed, which is essential for a sports event."
+      },
+      "deliverables": {
+        "fr": ["Affiche 4×3", "Story et post Instagram", "Bannière Facebook"],
+        "en": ["4×3 poster", "Instagram story and post", "Facebook banner"]
+      },
+      "tools": ["Adobe Photoshop", "Adobe Illustrator"]
+    },
+    {
+      "slug": "village",
+      "cover": "mon-projet-village.webp",
+      "category": "event",
+      "year": "2023",
+      "title": { "fr": "Mon Projet Village", "en": "My Village Project" },
+      "client": { "fr": "Projet local", "en": "Local project" },
+      "alt": { "fr": "Affiche du projet village", "en": "Poster for the village project" },
+      "brief": {
+        "fr": "Un projet communautaire qui rassemble habitants et associations autour d'une initiative locale. L'affiche devait parler à un public varié, avec des messages simples et une dimension chaleureuse.",
+        "en": "A community project bringing residents and associations together around a local initiative. The poster had to speak to a varied audience, with simple messages and a warm dimension."
+      },
+      "idea": {
+        "fr": "Illustration et typographie dessinées à la main pour donner un ton vivant et accessible. Les informations pratiques sont regroupées dans un bloc unique, facile à trouver d'un coup d'œil.",
+        "en": "Hand-drawn illustration and typography for a lively, approachable tone. Practical information is grouped into a single block, easy to find at a glance."
+      },
+      "result": {
+        "fr": "Le visuel a servi de référence commune pour l'événement et a été réutilisé par les associations partenaires, ce qui a donné une identité cohérente à l'ensemble.",
+        "en": "The visual became a shared reference for the event and was reused by partner associations, giving the whole initiative a coherent identity."
+      },
+      "deliverables": {
+        "fr": ["Affiche 4×3", "Flyer A5", "Visuel partenaires", "Banderoles"],
+        "en": ["4×3 poster", "A5 flyer", "Partner visual", "Banners"]
+      },
+      "tools": ["Adobe Illustrator", "Adobe InDesign"]
+    },
+    {
+      "slug": "praise-the-lord",
+      "cover": "praise-the-lord.webp",
+      "category": "culture",
+      "year": "2023",
+      "title": { "fr": "Praise the Lord", "en": "Praise the Lord" },
+      "client": { "fr": "Événement musical", "en": "Music event" },
+      "alt": { "fr": "Affiche pour l'événement Praise the Lord", "en": "Poster for the Praise the Lord event" },
+      "brief": {
+        "fr": "Un événement musical qui devait attirer un public large, du public habituel des concerts aux personnes qui découvrent le genre. L'atmosphère devait être festive tout en restant respectueuse du message.",
+        "en": "A music event that had to attract a wide audience, from regular concert-goers to people discovering the genre. The atmosphere had to be festive while staying respectful of the message."
+      },
+      "idea": {
+        "fr": "Palette sombre et lumière froide pour créer un contraste nocturne, avec un titre très présent qui fonctionne comme un slogan. L'affiche reste sobre pour laisser le public imaginer le reste.",
+        "en": "A dark palette and cool light create a nocturnal contrast, with a title that works like a slogan. The poster stays restrained, letting the audience imagine the rest."
+      },
+      "result": {
+        "fr": "Un visuel fort, identifiable en un instant, décliné pour l'affichage urbain comme pour les réseaux sociaux sans perdre son caractère.",
+        "en": "A strong visual, identifiable at a glance, adapted for outdoor advertising and social media without losing its character."
+      },
+      "deliverables": {
+        "fr": ["Affiche 4×3", "Story Instagram", "Visuel Facebook"],
+        "en": ["4×3 poster", "Instagram story", "Facebook visual"]
+      },
+      "tools": ["Adobe Photoshop", "Adobe Illustrator"]
+    },
+    {
+      "slug": "sun",
+      "cover": "SUN2.webp",
+      "category": "campaign",
+      "year": "2023",
+      "title": { "fr": "SUN", "en": "SUN" },
+      "client": { "fr": "Campagne SUN", "en": "SUN campaign" },
+      "alt": { "fr": "Affiche de la campagne SUN", "en": "SUN campaign poster" },
+      "brief": {
+        "fr": "Campagne saisonnière pour une marque qui voulait affirmer sa présence pendant la période chaude. Le visuel devait évoquer la lumière et la chaleur sans tomber dans les codes clichédés de l'été.",
+        "en": "A seasonal campaign for a brand that wanted to assert its presence during the warm season. The visual had to evoke light and warmth without falling into clichéd summer codes."
+      },
+      "idea": {
+        "fr": "Contraste chaud/froid et dégradé lumineux pour créer une ambiance de fin de journée. La composition laisse une large respiration autour du sujet, ce qui donne au visuel un caractère éditorial plutôt qu'advertising.",
+        "en": "A warm/cool contrast and a luminous gradient create a late-afternoon mood. The composition leaves generous space around the subject, giving the visual an editorial rather than advertising character."
+      },
+      "result": {
+        "fr": "L'affiche a été retenue pour la campagne saisonnière et réutilisée en affichage digital, avec une lisibilité préservée sur fond clair comme sur fond sombre.",
+        "en": "The poster was selected for the seasonal campaign and reused for digital display, keeping its readability on both light and dark backgrounds."
+      },
+      "deliverables": {
+        "fr": ["Affiche 4×3", "Déclinaison paysage", "Bannière web"],
+        "en": ["4×3 poster", "Landscape adaptation", "Web banner"]
+      },
+      "tools": ["Adobe Photoshop", "Adobe Lightroom"]
+    },
+    {
+      "slug": "yomi",
+      "cover": "Yomi-Publicite.webp",
+      "category": "campaign",
+      "year": "2023",
+      "title": { "fr": "Yomi", "en": "Yomi" },
+      "client": { "fr": "Publicité Yomi", "en": "Yomi advertising" },
+      "alt": { "fr": "Affiche publicitaire pour Yomi", "en": "Advertising poster for Yomi" },
+      "brief": {
+        "fr": "Une affiche publicitaire destinée à promouvoir une offre commerciale, avec un fort accent sur les personnes et l'émotion. Le client voulait un rendu professionnel mais chaleureux, loin des visuels trop lisses.",
+        "en": "An advertising poster designed to promote a commercial offer, with a strong focus on people and emotion. The client wanted a professional but warm result, far from overly polished visuals."
+      },
+      "idea": {
+        "fr": "J'ai travaillé la lumière naturelle et les tons de peau pour que le sujet reste au centre de l'image. Le texte, réduit à l'essentiel, s'intègre dans la composition sans jamais la couper.",
+        "en": "I worked on natural light and skin tones so the subject stays at the centre of the image. The text, reduced to essentials, blends into the composition without ever cutting it."
+      },
+      "result": {
+        "fr": "Le visuel associe une exigence professionnelle à une proximité humaine, ce qui le rend adapté à la fois à l'affichage imprimé et aux réseaux sociaux.",
+        "en": "The visual combines professional rigour with human closeness, making it suitable for both print advertising and social media."
+      },
+      "deliverables": {
+        "fr": ["Affiche 4×3", "Version verticale réseaux", "Flyer"],
+        "en": ["4×3 poster", "Vertical social version", "Flyer"]
+      },
+      "tools": ["Adobe Photoshop", "Adobe Lightroom"]
+    }
+  ]
+}
