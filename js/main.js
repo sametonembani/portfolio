@@ -308,7 +308,7 @@ document.addEventListener("keydown", (e) => {
 });
 
 /* ---------------------------------------------------------
-   5) FORMULAIRE DE CONTACT (Netlify Forms)
+   5) FORMULAIRE DE CONTACT (FormSubmit)
 --------------------------------------------------------- */
 const form = document.getElementById("contactForm");
 const formStatus = document.getElementById("formStatus");
