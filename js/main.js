@@ -283,10 +283,12 @@ if (form) {
     setStatus("pending", "form.sending");
 
     try {
+      const payload = Object.fromEntries(new FormData(form));
+      if (payload.email) payload._replyto = payload.email;
       const res = await fetch(FORM_ENDPOINT, {
         method: "POST",
         headers: { "Content-Type": "application/json", "Accept": "application/json" },
-        body: JSON.stringify(Object.fromEntries(new FormData(form))),
+        body: JSON.stringify(payload),
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok || String(data.success) !== "true") throw new Error("HTTP " + res.status);

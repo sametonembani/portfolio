@@ -197,10 +197,12 @@
     setStatus("pending", "form.sending");
 
     try {
+      var payload = Object.fromEntries(new FormData(form));
+      if (payload.contact && payload.contact.indexOf("@") > -1) payload._replyto = payload.contact;
       var res = await fetch(FORM_ENDPOINT, {
         method: "POST",
         headers: { "Content-Type": "application/json", "Accept": "application/json" },
-        body: JSON.stringify(Object.fromEntries(new FormData(form))),
+        body: JSON.stringify(payload),
       });
       var data = await res.json().catch(function () { return {}; });
       if (!res.ok || String(data.success) !== "true") throw new Error("HTTP " + res.status);
